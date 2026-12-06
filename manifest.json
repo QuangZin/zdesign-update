@@ -1,0 +1,202 @@
+{
+ "updated": "2026-12-06",
+ "packages": [
+  {
+   "id": "bender",
+   "version": "1.1.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinhBender_v1.1.2s.rbz",
+   "sha256": "acb3fee4c4ffebcfd20d42221884470b4d7b655bf6b2d4397ed390c97a75377a",
+   "size": 65106
+  },
+  {
+   "id": "array",
+   "version": "1.1.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinhARRAY_v1.1.2.rbz",
+   "sha256": "ceebdc14cf6281888b99fbbdbaa39f8c5ea233e230bdd48556a340183a29768f",
+   "size": 105280
+  },
+  {
+   "id": "bevel",
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Bevel_v1.0.1s.rbz",
+   "sha256": "672aa2332816252428369d0c152720951f195d4a110c1f7192c731138e0dad90",
+   "size": 124331
+  },
+  {
+   "id": "floor",
+   "version": "1.1.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-FLOOR_v1.1.2s.rbz",
+   "sha256": "3896f8a78141fd3ef6b9056c183f9874b0ffb00e4a8cbcd2019d91ca96a14918",
+   "size": 99358
+  },
+  {
+   "id": "site",
+   "version": "1.4.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-SITE_v1.4.2s.rbz",
+   "sha256": "742c8122b303c5887013f239cea174b71691b7d38249576aac9b094575141762",
+   "size": 118856
+  },
+  {
+   "id": "tool1002",
+   "version": "1.0.4",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Tool1002_v1.0.4.rbz",
+   "sha256": "a2f203b9df5f69cc36d35f94ced957a63a8dad95d0a4f1ef0235688f978698e8",
+   "size": 121077
+  },
+  {
+   "id": "vector",
+   "version": "1.0.5",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-VectorTracing_v1.0.5.rbz",
+   "sha256": "d23dd9f78459a8f2731434c079d92301e87fa8fe3729d983d74be32e2e9f6de6",
+   "size": 100920
+  },
+  {
+   "id": "wall",
+   "version": "1.0.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-WALL_v1.0.3.rbz",
+   "sha256": "532c30a7684e39072177fa4e7bb151de6e84d5808ec2ff478aceb2d98e4f8ec2",
+   "size": 86438
+  },
+  {
+   "id": "led",
+   "version": "1.0.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-LEDlight_v1.0.3.rbz",
+   "sha256": "d2a02966b3df83a98717a63349cc410cd33e2d36d5a7c6e6f7be8642cfc58224",
+   "size": 163328
+  },
+  {
+   "id": "surface",
+   "version": "1.2.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Surface_v1.2.3.rbz",
+   "sha256": "6326bf90f491cfa2a9f341f62194709267233c53c319c3e1086b5709697eb818",
+   "size": 137397
+  },
+  {
+   "id": "tools2",
+   "version": "2.2.1",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Tool_V2_v2.2.1s.rbz",
+   "sha256": "6b806b05014e19696677d2775f8b0b8924e79e4a6bb50ea79eea85a3ca9572dd",
+   "size": 195006
+  },
+  {
+   "id": "uvmap",
+   "version": "1.1.4",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-UVMap_v1.1.4.rbz",
+   "sha256": "cbf745f3b9ced75b666a074bd2c61a10e315f151f4b6fa8b8d4f7f2fdfce7e17",
+   "size": 170625
+  },
+  {
+   "id": "walldecor",
+   "version": "1.3.4",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-WallDecor_v1.3.4s.rbz",
+   "sha256": "77fd32951225cbf568542c335e51bee38c886cb995c02956a5451c8d5f9feef6",
+   "size": 172663
+  },
+  {
+   "id": "ceiling",
+   "version": "1.2.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Ceiling_v1.2.2.rbz",
+   "sha256": "4124532beea04b735c27ea12d38c09853cf0fa927fffefc1d60206e5031982fc",
+   "size": 212505
+  },
+  {
+   "id": "texture",
+   "version": "1.3.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-TextureStudio_v1.3.2s.rbz",
+   "sha256": "2fbcf182aca848dc3e95e5fc4674e033b290025350ff64fb6b5ba1e7056d3878",
+   "size": 228168
+  },
+  {
+   "id": "meshpro",
+   "version": "1.2.6",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-MeshPro_v1.2.6.rbz",
+   "sha256": "3b508fc044f701b6a7e03534b803d60cf0e2bc0b1840c85178e126a319ce0ae0",
+   "size": 326968
+  },
+  {
+   "id": "render",
+   "version": "1.4.6",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-UltraRENDER_v1.4.6.rbz",
+   "sha256": "d9bb3c8f7ba9030c0c1378ecd761ccca3cf6b1bf8d15c02b395cd7f20bbc70c0",
+   "size": 458445
+  },
+  {
+   "id": "tools3",
+   "version": "3.8.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-TOOLs_V3_v3.8.3.rbz",
+   "sha256": "b61d2f150c0db7987a722681f5583f5fae3a972a67a309e0efca2c4c08b7fe73",
+   "size": 401144
+  },
+  {
+   "id": "steel",
+   "version": "1.6.7",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-STEEL_v1.6.7.rbz",
+   "sha256": "99491e22e20c8e48a0fec957383f37d3a55fcb00838ce99afdb7463531c977aa",
+   "size": 518380
+  },
+  {
+   "id": "arcconcept",
+   "version": "1.3.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-ArcConcept_v1.3.3s.rbz",
+   "sha256": "b04f843815b47ad130e87f2053f8a898ba53d70d810ff60f8f05d0798d1de5ce",
+   "size": 635727
+  },
+  {
+   "id": "fixlib",
+   "version": "2.4.4",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-FixLibrary_v2.4.4.rbz",
+   "sha256": "f806034bb232fc5a2f49de8856a428151719e891786bdee7c3e0187d239a8a4c",
+   "size": 677312
+  },
+  {
+   "id": "door",
+   "version": "1.2.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.2.3.rbz",
+   "sha256": "d945a3848f174e2e7aa528a6d89a4eb171bc5494bd5ede8b6d9edc6f1af7c41a",
+   "size": 746070
+  },
+  {
+   "id": "stair",
+   "version": "1.5.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.5.3s.rbz",
+   "sha256": "70bf816617bca5a8953f4c35f1e424fad3e69bd824876be5567695417be02c63",
+   "size": 1046279
+  },
+  {
+   "id": "ultrasu",
+   "version": "1.9.7",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/UltraSU_v1.9.7.rbz",
+   "sha256": "dfb73b93aeb04a02e78e3fa18b78851b45a8cac33f37d504fb40d221d2b0e137",
+   "size": 1282467,
+   "name": "UltraSU"
+  },
+  {
+   "id": "livelayout",
+   "version": "2.7.4",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-LIVELayout_v2.7.4.rbz",
+   "sha256": "758d172c61fac7d6725919227bd4ca18765dc9d84dd494e75769750658101f8e",
+   "size": 1261372
+  },
+  {
+   "id": "tools1",
+   "version": "6.4.6",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Tool_V1_v6.4.6s.rbz",
+   "sha256": "3acd4d06c2c80d17c9a4fcbcfa974fe81eec4e70f36d982609677faa805508d8",
+   "size": 2098030
+  },
+  {
+   "id": "house",
+   "version": "1.14.1",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.14.1.rbz",
+   "sha256": "7c9672910797055e40440b13a2c16945d07c8b5da09bf7757924dbe7b414f6bc",
+   "size": 2505857
+  },
+  {
+   "id": "gate",
+   "version": "1.4.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-GATE_v1.4.3.rbz",
+   "sha256": "8f43be33d45118d01535abd1819d5673dbe29537794dc30c3d3dd63ba4c822ea",
+   "size": 3257886
+  }
+ ]
+}
