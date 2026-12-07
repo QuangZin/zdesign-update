@@ -157,17 +157,17 @@
   },
   {
    "id": "stair",
-   "version": "1.5.3",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.5.3s.rbz",
-   "sha256": "70bf816617bca5a8953f4c35f1e424fad3e69bd824876be5567695417be02c63",
-   "size": 1046279
+   "version": "1.6.0",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.6.0.rbz",
+   "sha256": "6e46426d0ad0d059f59e0764cf021535fd4e93e76c8f9655f6a0ab167a0242aa",
+   "size": 1392254
   },
   {
    "id": "ultrasu",
-   "version": "1.9.10",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/UltraSU_v1.9.10.rbz",
-   "sha256": "ad00b335e2fced038da8358041a4c9a1dcb0ba1ee957e8e3068f0f4a23db99c1",
-   "size": 1306723,
+   "version": "1.9.12",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/UltraSU_v1.9.12.rbz",
+   "sha256": "3ada527340f16b3f61400867e00b87d7ac27518ec7b36deb60ab23d15baa6c80",
+   "size": 687737,
    "name": "UltraSU"
   },
   {
@@ -186,10 +186,10 @@
   },
   {
    "id": "house",
-   "version": "1.15.3",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.15.3.rbz",
-   "sha256": "4fe75d71eee8d0b4e17d9ec686941a91e22c0428638fd2097361978d88ffc0da",
-   "size": 2524783
+   "version": "1.15.5",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.15.5.rbz",
+   "sha256": "7daddbed85eccd313809341a359ef2cca0103be2a61b686342041250ee33611e",
+   "size": 2534114
   },
   {
    "id": "gate",
