@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "packages": [
   {
    "id": "bender",
@@ -164,10 +164,10 @@
   },
   {
    "id": "ultrasu",
-   "version": "1.9.7",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/UltraSU_v1.9.7.rbz",
-   "sha256": "dfb73b93aeb04a02e78e3fa18b78851b45a8cac33f37d504fb40d221d2b0e137",
-   "size": 1282467,
+   "version": "1.9.10",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/UltraSU_v1.9.10.rbz",
+   "sha256": "ad00b335e2fced038da8358041a4c9a1dcb0ba1ee957e8e3068f0f4a23db99c1",
+   "size": 1306723,
    "name": "UltraSU"
   },
   {
