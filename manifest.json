@@ -157,10 +157,10 @@
   },
   {
    "id": "stair",
-   "version": "1.6.1",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.6.1.rbz",
-   "sha256": "1e5c16c2e75d9d074ab01bd005dedc6ec1b75b65ff55f39ea9cc8bfc7fadfeea",
-   "size": 1399539
+   "version": "1.6.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.6.2.rbz",
+   "sha256": "a00019fa8e38ae7bf51cea1138bfe097d9c37052a454f60e9d94c167e5ee54e6",
+   "size": 1399683
   },
   {
    "id": "ultrasu",
