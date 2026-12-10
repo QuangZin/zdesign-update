@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "packages": [
   {
    "id": "bender",
@@ -24,10 +24,10 @@
   },
   {
    "id": "floor",
-   "version": "1.2.1",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-FLOOR_v1.2.1.rbz",
-   "sha256": "795dcabbc211eb1b4645b6e0c1dd1bc68f79b19559d8213006915f208eda9344",
-   "size": 6815110
+   "version": "1.2.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-FLOOR_v1.2.2.rbz",
+   "sha256": "a0d7fcca890a1e1f917c0cde87cd6361e92dfb6c6562386dd88220d7b6058553",
+   "size": 6817750
   },
   {
    "id": "site",
@@ -94,10 +94,10 @@
   },
   {
    "id": "ceiling",
-   "version": "1.2.2",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Ceiling_v1.2.2.rbz",
-   "sha256": "4124532beea04b735c27ea12d38c09853cf0fa927fffefc1d60206e5031982fc",
-   "size": 212505
+   "version": "1.2.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Ceiling_v1.2.3.rbz",
+   "sha256": "1bcdd7b5b6ea76c420e64ec8543ec3f583d3bb53de6cd4adeb5425a37b22e440",
+   "size": 212762
   },
   {
    "id": "texture",
@@ -150,17 +150,17 @@
   },
   {
    "id": "door",
-   "version": "1.5.0",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.5.0.rbz",
-   "sha256": "e055fb89b1fc814996d9d732c7aeaaae770e6ef8064e19e792d21b793b026ba1",
-   "size": 10645160
+   "version": "1.5.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.5.2.rbz",
+   "sha256": "e778238211e0165dbc53d96ea1b855a3616edee80298e133e2105ff7628c2b7e",
+   "size": 10668055
   },
   {
    "id": "stair",
-   "version": "1.7.1",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.7.1.rbz",
-   "sha256": "8766561327013fadbda531a7b747672ee66eecd679136c6ed13fc57d3a56e6f7",
-   "size": 3914175
+   "version": "1.7.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.7.3.rbz",
+   "sha256": "62b83ee5bd079641218d5eeea9e80d7d2228bd36b7fca8e1669a63acfc0054f6",
+   "size": 4763571
   },
   {
    "id": "ultrasu",
@@ -186,10 +186,10 @@
   },
   {
    "id": "house",
-   "version": "1.16.1",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.16.1.rbz",
-   "sha256": "16b5a3322d24ba72ddd3b28c95766e3ccd25e42c83faae34c14f1c5fa91e2a7f",
-   "size": 9897668
+   "version": "1.16.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.16.2.rbz",
+   "sha256": "751cb447f4bb5a288962430e135a29c29ea8c3802171d0c6f31f029869295424",
+   "size": 9916635
   },
   {
    "id": "gate",
