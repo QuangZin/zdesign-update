@@ -24,10 +24,10 @@
   },
   {
    "id": "floor",
-   "version": "1.2.2",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-FLOOR_v1.2.2.rbz",
-   "sha256": "a0d7fcca890a1e1f917c0cde87cd6361e92dfb6c6562386dd88220d7b6058553",
-   "size": 6817750
+   "version": "1.2.4",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-FLOOR_v1.2.4.rbz",
+   "sha256": "ac251f0e876fc228418ac0e9b4514c376b8b36bbb4b352c1cfb099e8c5746b4f",
+   "size": 15598137
   },
   {
    "id": "site",
@@ -150,17 +150,17 @@
   },
   {
    "id": "door",
-   "version": "1.5.2",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.5.2.rbz",
-   "sha256": "e778238211e0165dbc53d96ea1b855a3616edee80298e133e2105ff7628c2b7e",
-   "size": 10668055
+   "version": "1.6.0",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.6.0.rbz",
+   "sha256": "8c3043aaa6d0bb1e67f639172d7d458ca113483952222a06852b9829c0e96d8a",
+   "size": 10688284
   },
   {
    "id": "stair",
-   "version": "1.7.4",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.7.4.rbz",
-   "sha256": "9272943315bc9d990f2bf4c9d64e033963e186a225b264512682ed1cf3ce2148",
-   "size": 4777910
+   "version": "1.7.6",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayvinhStair_v1.7.6.rbz",
+   "sha256": "254b78e112ffa1bc043faf9e2799c99ec07e2ffcdef5722a02f742a59dfaef21",
+   "size": 4784356
   },
   {
    "id": "ultrasu",
@@ -186,10 +186,10 @@
   },
   {
    "id": "house",
-   "version": "1.16.6",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.16.6.rbz",
-   "sha256": "9015f0efc5bb135b0ba8896d335fb0dce2e24a81ead52daa1fb0766489478c54",
-   "size": 9927950
+   "version": "1.16.8",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.16.8.rbz",
+   "sha256": "0eba2111294fa90e8ed6e5d40079964b3acd5a489375a42720831d12ba7a3d58",
+   "size": 9930495
   },
   {
    "id": "gate",
