@@ -186,10 +186,10 @@
   },
   {
    "id": "house",
-   "version": "1.16.2",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.16.2.rbz",
-   "sha256": "751cb447f4bb5a288962430e135a29c29ea8c3802171d0c6f31f029869295424",
-   "size": 9916635
+   "version": "1.16.3",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-House_v1.16.3.rbz",
+   "sha256": "ece874db04fa50a9df920d2f4ee87c1ca35f36231e5abc3fc3e23d8e26bbc04a",
+   "size": 9917767
   },
   {
    "id": "gate",
