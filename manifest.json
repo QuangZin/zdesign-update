@@ -115,10 +115,10 @@
   },
   {
    "id": "render",
-   "version": "1.5.7",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-UltraRENDER_v1.5.7.rbz",
-   "sha256": "de92da74c96fbf175bd08c839b9bb2545e17b25caf033080406695fb1cef5f8e",
-   "size": 5796555
+   "version": "1.5.8",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-UltraRENDER_v1.5.8.rbz",
+   "sha256": "c007aad55cc9cceee397d330f87582a80245a1e74c26928f339888fbb59b69e8",
+   "size": 5797787
   },
   {
    "id": "tools3",
