@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "packages": [
   {
    "id": "bender",
@@ -150,9 +150,9 @@
   },
   {
    "id": "door",
-   "version": "1.6.1",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.6.1.rbz",
-   "sha256": "b31ff49290372f5c691e1583094952c2b77d02260bd18b83263f7745c3d46870",
+   "version": "1.6.2",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-DOOR_v1.6.2.rbz",
+   "sha256": "0dff14dfdd7276795422e686913f1e0f1d3b4d88fa774ccf621f40341d8370e1",
    "size": 10698014
   },
   {
