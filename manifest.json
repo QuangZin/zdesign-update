@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "packages": [
   {
    "id": "bender",
@@ -115,10 +115,10 @@
   },
   {
    "id": "render",
-   "version": "1.5.2",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-UltraRENDER_v1.5.2.rbz",
-   "sha256": "c99891264ebd5887ee37331eb1b4eb77931dbd8f25ca48ed7fc79dc614b5fab2",
-   "size": 5259586
+   "version": "1.5.5",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-UltraRENDER_v1.5.5.rbz",
+   "sha256": "fd50b8ca02cf6ccb207ef26f2a490e9adcb44db632c09f4a8738d0f41975c9a5",
+   "size": 5562159
   },
   {
    "id": "tools3",
