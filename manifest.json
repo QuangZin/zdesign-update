@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "packages": [
   {
    "id": "bender",
@@ -38,10 +38,10 @@
   },
   {
    "id": "tool1002",
-   "version": "1.0.4",
-   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Tool1002_v1.0.4.rbz",
-   "sha256": "a2f203b9df5f69cc36d35f94ced957a63a8dad95d0a4f1ef0235688f978698e8",
-   "size": 121077
+   "version": "1.0.5",
+   "url": "https://raw.githubusercontent.com/QuangZin/zdesign-update/main/ThayVinh-Tool1002_v1.0.5.rbz",
+   "sha256": "919b50793da44f07bb6e60f16757b433998746ce0151ef90609b820d183d5b97",
+   "size": 150740
   },
   {
    "id": "vector",
